@@ -19,3 +19,13 @@ Example: `FM-MATH-G05-FRAC-001/`
 - `approval_history.md`
 
 Keep generated video and high-resolution media in approved external storage when repository size would become impractical. Store stable links and version details here.
+
+
+## Active projects
+
+### FM-MATH-G05-FRAC-001 — What Is a Fraction? The Whole Matters
+- `FM-MATH-G05-FRAC-001/01_brief.md`
+- `FM-MATH-G05-FRAC-001/02_research.md`
+- `FM-MATH-G05-FRAC-001/03_lesson_plan.md`
+
+Status: Draft created. G1 brief and G2 research approval are pending. Scriptwriting and downstream production gates have not started.
