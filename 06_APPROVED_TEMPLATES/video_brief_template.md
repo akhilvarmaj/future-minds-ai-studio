@@ -1,0 +1,22 @@
+# Video Brief
+
+- Project ID:
+- Working title:
+- Subject/topic:
+- Grade:
+- Board/curriculum (if applicable):
+- Audience:
+- Video objective:
+- Learning outcomes:
+- Central message:
+- Target duration:
+- Platform/aspect ratio:
+- Language:
+- Required assets:
+- Required references:
+- Constraints:
+- Assumptions:
+- Open questions:
+- G1 decision: Pending / Approved / Rejected
+- Reviewer:
+- Date:
