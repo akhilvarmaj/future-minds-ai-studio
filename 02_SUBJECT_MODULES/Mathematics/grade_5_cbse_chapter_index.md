@@ -2,7 +2,7 @@
 
 **Pilot:** CBSE-first, English teaching language  
 **Textbook:** NCERT, *Maths Mela*, Class 5  
-**Status:** Chapter-title index assembled; chapter-by-chapter content inspection still required.
+**Status:** Chapters 1–2 inspected from the official English PDFs; chapters 3–15 still require inspection.
 
 ## Chapter list
 
@@ -10,8 +10,8 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 
 | No. | Chapter title | Initial knowledge-base status |
 |---:|---|---|
-| 1 | We the Travellers — I | Title cross-checked; chapter content pending |
-| 2 | Fractions | Title cross-checked; separate topic record exists; chapter content pending |
+| 1 | We the Travellers — I | Official English PDF inspected; knowledge record updated |
+| 2 | Fractions | Official English PDF inspected; knowledge record updated; reconcile separate topic record |
 | 3 | Angles as Turns | Title cross-checked; chapter content pending |
 | 4 | We the Travellers — II | Title cross-checked; chapter content pending |
 | 5 | Far and Near | Title cross-checked; chapter content pending |
@@ -29,7 +29,7 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 ## How to use this index
 
 - Do not infer a chapter's complete contents from its title.
-- For each chapter, inspect the official English NCERT chapter PDF before writing detailed summaries, learning outcomes, examples, or page references.
+- Chapters 1 and 2 have source-inspected records; continue with Chapter 3 onward using the official English NCERT PDFs.
 - Keep textbook content distinct from CBSE SAFAL assessment competencies.
 - Record page-level evidence, activities, vocabulary, representations, and exercise types from the chapter itself.
 - Add a topic-to-SAFAL competency mapping only when the link is justified by the source text.
@@ -37,9 +37,11 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 
 ## Sources
 
-1. NCERT official textbook portal, *Maths Mela*, Class 5: https://ncert.nic.in/textbook.php?cemm1=0-14
-2. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
-3. Cross-check for chapter titles only: https://www.learncbse.net/ncert-books/class-5/maths/
+1. NCERT official Class 5 textbook portal, *Maths Mela*: https://ncert.nic.in/textbook.php?eemm1=0-15
+2. Official English Chapter 1 PDF: https://ncert.nic.in/textbook/pdf/eemm101.pdf
+3. Official English Chapter 2 PDF: https://ncert.nic.in/textbook/pdf/eemm102.pdf
+4. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
+5. Cross-check for chapter titles only: https://www.learncbse.net/ncert-books/class-5/maths/
 
 ## Copyright and use
 
