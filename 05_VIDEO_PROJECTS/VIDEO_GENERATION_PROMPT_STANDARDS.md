@@ -20,6 +20,7 @@ Include every applicable item directly in the written prompt:
 - Character count, identity, clothing, pose, expression, gaze, hand placement, and allowed/prohibited movement.
 - Classroom/background identity, camera angle, shot size, framing, perspective, lighting, furniture and prop constraints.
 - Exact object geometry and physical dimensions, including width, height, length, thickness, section count, spacing, ratios, alignment, and shaded/selected regions.
+- If measurements are part of the teaching objective, make the required measurement labels visibly present in the static image or explicitly schedule them as post-production overlays. Do not both require visible measurements and prohibit text in the same prompt. State exact label wording, units, placement, and which object/segment each label belongs to.
 - Mathematical formulas and expected values where the scene teaches mathematics.
 - Exact dialogue, language, pronunciation/delivery direction, audio constraints, and time-coded action/dialogue schedule. Use 500 ms beats when requested or useful; ensure the spoken line realistically fits the clip.
 - On-screen text/captions policy, including what must not be generated and what will be composited in post-production.
