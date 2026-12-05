@@ -26,6 +26,7 @@ Keep generated video and high-resolution media in approved external storage when
 - `FM-MATH-G05-FRAC-001/01_brief.md` — G1 approved by owner on 2026-12-05.
 - `FM-MATH-G05-FRAC-001/02_research.md` — G2 approved by owner on 2026-12-05.
 - `FM-MATH-G05-FRAC-001/03_lesson_plan.md` — lesson plan aligned to flexible 8-second scene production.
-- `FM-MATH-G05-FRAC-001/04_script.md` — four-scene, 32-second script draft with 500 ms beat timing; G3 approval pending.
+- `FM-MATH-G05-FRAC-001/04_script.md` — four-scene, 32-second script with 500 ms beat timing; G3 approved by owner on 2026-12-05.
+- `FM-MATH-G05-FRAC-001/05_creative_direction.md` — G4 creative direction draft; owner approval pending.
 
-Status: G1 and G2 complete. G3 script draft is ready for human review. Storyboard and later production gates have not started.
+Status: G1, G2 and G3 complete. G4 creative direction is ready for human review. Storyboard and later production gates have not started.
