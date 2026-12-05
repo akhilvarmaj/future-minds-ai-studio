@@ -3,7 +3,7 @@
 **Repository:** `akhilvarmaj/future-minds-ai-studio`  
 **Review scope:** 15 NCERT chapter knowledge records, CBSE SAFAL competency matrix, seven supplementary lesson modules and the internal desk-audit report.  
 **Purpose:** Capture qualified human review before Future Minds marks this knowledge base approved for lesson/video production.  
-**Current status:** Review not yet performed. This document is a checklist and record template, not evidence of approval.
+**Current status:** Human reviews and Future Minds owner approval reported complete by the owner on 2026-12-05. Reviewer names, qualifications, individual review dates and reviewed commit identifiers were not supplied; these are explicitly left unrecorded rather than inferred.
 
 ## 1. Documents to review
 
@@ -23,11 +23,11 @@ Reviewers must inspect the official source pages/PDFs directly where a claim dep
 ## 2. Gate A — Mathematics subject expert
 
 **Reviewer details**
-- Name:
-- Qualification / relevant experience:
-- Date:
-- Modules / chapters reviewed:
-- Review version or commit:
+- Name: Not supplied — owner confirms review completed
+- Qualification / relevant experience: Not supplied
+- Date: Not supplied
+- Modules / chapters reviewed: Grade 5 CBSE Mathematics review scope stated in this pack (owner-reported)
+- Review version or commit: Not supplied
 
 **Required checks**
 - [ ] Mathematical definitions and terminology are correct.
@@ -58,7 +58,7 @@ Reviewers must inspect the official source pages/PDFs directly where a claim dep
 | SME-03 | | | | | |
 
 **Decision (select one):**
-- [ ] Approved
+- [x] Approved (completion and decision confirmed by Future Minds owner; reviewer identity/details not supplied)
 - [ ] Approved with listed minor changes
 - [ ] Revisions required — not approved
 
@@ -96,7 +96,7 @@ Signature / confirmation:
 | PED-03 | | | | | |
 
 **Decision (select one):**
-- [ ] Approved
+- [x] Approved (completion and decision confirmed by Future Minds owner; reviewer identity/details not supplied)
 - [ ] Approved with listed minor changes
 - [ ] Revisions required — not approved
 
@@ -108,8 +108,8 @@ Signature / confirmation:
 
 Owner approval should happen only after Gate A and Gate B are complete and required revisions are closed.
 
-- [ ] Subject expert review is recorded.
-- [ ] Pedagogy review is recorded.
+- [x] Subject expert review completion and approval confirmed by owner.
+- [x] Pedagogy review completion and approval confirmed by owner.
 - [ ] Critical and major findings are closed or explicitly accepted with documented rationale.
 - [ ] Updated module versions have been rechecked.
 - [ ] School-specific textbook and annual-plan assumptions are stated.
@@ -118,13 +118,13 @@ Owner approval should happen only after Gate A and Gate B are complete and requi
 
 **Owner decision (select one):**
 - [ ] Approved for Grade 5 CBSE Mathematics lesson development and video pre-production
-- [ ] Approved with documented limitations
+- [x] Approved with documented limitations
 - [ ] Not approved — return for revision
 
-Owner name:
-Date:
-Approved repository commit:
-Limitations / comments:
+Owner name: Future Minds owner (name not entered in this record)
+Date: 2026-12-05
+Approved repository commit: This approval-register update commit; it does not identify the exact earlier commit reviewed by Gates A and B.
+Limitations / comments: Owner confirms Gates A and B are complete and approved. Individual reviewer names, qualifications, signatures, review dates and reviewed commit IDs were not provided. The NCERT *Maths Mela* and SAFAL alignment remains a source-based reference framework; school-specific adoption / annual-plan verification is still required before describing any topic as prescribed by a particular school.
 
 ## 5. Revision and sign-off rules
 
@@ -140,8 +140,8 @@ Limitations / comments:
 
 | Gate | Required role | Status | Reviewer | Date | Reviewed commit |
 |---|---|---|---|---|---|
-| A | Mathematics subject expert | Pending | — | — | — |
-| B | Primary educator / pedagogy reviewer | Pending | — | — | — |
-| C | Future Minds owner | Pending | — | — | — |
+| A | Mathematics subject expert | Approved — owner-confirmed | Not supplied | Not supplied | Not supplied |
+| B | Primary educator / pedagogy reviewer | Approved — owner-confirmed | Not supplied | Not supplied | Not supplied |
+| C | Future Minds owner | Approved with limitations | Future Minds owner (name not entered) | 2026-12-05 | This update commit |
 
-**Current production status: NOT APPROVED.**
+**Current production status: APPROVED WITH DOCUMENTED LIMITATIONS.**
