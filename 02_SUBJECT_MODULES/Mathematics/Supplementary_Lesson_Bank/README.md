@@ -17,7 +17,7 @@ All examples, stories, diagrams, prompts, practice questions and assessments mus
 |---|---|---|---|---|
 | 1 | [Decimals foundations](decimals_foundations_grade_5_cbse.md) | 4.8; prerequisite for 4.9–4.11 | Tenths and hundredths, decimal place value, visual models, number line and magnitude | Draft created |
 | 2 | [Fraction–decimal connections](fraction_decimal_connections_grade_5_cbse.md) | 4.9 | Pictorial equivalence at L3; conversion up to hundredths at L4 | Draft created |
-| 3 | Decimal operations and contexts | 4.10, 4.11 | Addition/subtraction of decimals in contextual problems, with L4 distinction | Not started |
+| 3 | [Decimal operations and contexts](decimal_operations_contexts_grade_5_cbse.md) | 4.10, 4.11 | Addition/subtraction of decimals in contextual problems, with L4 distinction | Draft created |
 | 4 | Fractions in collections and operations | 4.5–4.7 | Part of a collection, fraction operations and contextual reasoning by proficiency level | Not started |
 | 5 | Money and denominations | 3.4 | Compose amounts, compare denominations, totals and change | Not started |
 | 6 | Volume with unit cubes | 3.1–3.2 | Estimate, build, compare and record volume of solid bodies in known units | Not started |
