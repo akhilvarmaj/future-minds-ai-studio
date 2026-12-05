@@ -99,3 +99,17 @@ For the comparison scene in project `FM-MATH-G05-FRAC-001`:
 
 ## Owner preference
 The owner expects critical review before prompts, complete written specifications, explicit clarification rather than assumptions, and a static-image approval gate before any video prompt.
+
+
+## Physical chalkboard teaching and handwritten takeaway
+When the owner requests a teacher to erase, redraw, or write a takeaway on a chalkboard, these are physical on-camera actions—not digital transitions or generated overlays.
+
+- Show the teacher physically holding and using a chalkboard duster to erase the specified chalk marks. Preserve the outer boundary or other elements explicitly designated to remain.
+- Show the teacher physically drawing each new line with chalk contacting the board. Lines must appear progressively from the chalk tip; do not use automatic morphing, dissolves, instant replacement, or floating graphic animation.
+- Keep the camera locked and frame the full teaching area and the teacher's writing hand. Do not let the teacher's body obscure the diagram or written content.
+- If a takeaway must be written freshly, show the teacher writing every requested word on the board in chalk, in the correct order, with visible hand/chalk contact. Do not pre-place the text, animate it digitally, or substitute subtitles.
+- Reserve a clearly visible board area for the takeaway before the scene starts. Keep the final mathematical model visible while the teacher writes the takeaway in a separate clear area.
+- Specify exact board wording, line breaks, capitalization, punctuation, and writing order. Check spelling and mathematical accuracy.
+- Keep the physical writing pace plausible and legible. If the requested amount of erasing, redrawing, explanation and handwriting cannot fit the clip duration, flag the timing conflict and request a longer duration or reduce the on-screen writing; never force implausibly fast handwriting.
+- Synchronize speech and chalk actions in one unified timeline. The teacher should say the relevant phrase as she writes or indicates it; no independent dialogue and gesture tracks.
+- Final audit: verify the unequal model was erased, the equal model was physically redrawn as exactly four equal parts, one part is shaded, all takeaway words were physically written, and the finished board is readable.
