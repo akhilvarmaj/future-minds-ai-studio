@@ -5,7 +5,7 @@
 - Gate: G6 — Video generation prompts
 - Approved references: `04_script.md`, `05_creative_direction.md`, `06_storyboard.md`
 - Runtime: four separate clips, exactly 8 seconds each; 32 seconds assembled
-- Status: G6 prompt package draft — owner approval required
+- Status: G6 generation prompt package — approved by owner on 2026-12-05
 
 ## Before generating
 Attach the approved source assets to the video generator for the relevant scene:
@@ -39,10 +39,7 @@ Use the same clean educational animation treatment, colour logic, rectangular st
 **Prompt:**
 Create an 8-second polished educational classroom animation using the attached approved Future Minds classroom and teacher reference images. Preserve the teacher's exact recognisable identity, face, hairstyle, age appearance, clothing and proportions. Do not redesign the teacher or classroom. At the beginning, show the teacher at eye level holding one complete, uncut horizontal rectangular paper strip. Keep the entire strip and its continuous outer boundary visible. Use a gentle, controlled push-in to a straight-on close-up. The teacher gestures around the outside boundary to communicate that the strip is one whole. Only after the complete unmarked strip has been clearly shown, introduce four evenly spaced guide divisions that create exactly four equal-width sections. The sections remain unshaded. End on a stable, centred front-facing view of the complete strip divided into four equal sections. Keep the background uncluttered and the strip large enough to read on a phone. Warm, clear classroom lighting, restrained navy/gold accents, no gradients, no fast camera movement.
 
-**Timing intent:**
-- 0–2s: establish the complete uncut whole.
-- 2–4.5s: teacher indicates the whole; four equal divisions appear.
-- 4.5–8s: hold the full four-section strip; no section shaded.
+**Timing intent:** 0–2s establish the complete uncut whole; 2–4.5s teacher indicates the whole and four equal divisions appear; 4.5–8s hold the full four-section strip, unshaded.
 
 **Negative constraints:** No extra strips, no food/pizza/cake analogy, no unequal partitions, no shading, no cropped edges, no extra people, no invented logos, no illegible generated words, no perspective angle, no camera shake.
 
@@ -54,11 +51,7 @@ Create an 8-second polished educational classroom animation using the attached a
 **Prompt:**
 Create an 8-second polished educational animation matching the attached approved Future Minds classroom and teacher references and the composition of Scene 1. Preserve the teacher's exact identity and clothing. Use the same horizontal rectangular strip, same dimensions, same position, same camera angle, same lighting, same background and same four equal-width sections. Begin with the complete strip divided into exactly four equal sections, all unshaded. The teacher points to all four sections to show that they are equal. Then fill exactly one end section with a single consistent highlight colour; keep the other three sections neutral and clearly separate. Preserve the full outer boundary of the whole. Use a straight-on view with no distortion. End with the complete four-part strip visible and exactly one part shaded. The animation should be calm, clean and suitable for Grade 5 learners on a mobile screen.
 
-**Timing intent:**
-- 0–2s: show and emphasise four equal sections.
-- 2–3.5s: shade exactly one of the four sections.
-- 3.5–6.5s: hold the one-of-four model while the teacher explains.
-- 6.5–8s: stable final model.
+**Timing intent:** 0–2s show and emphasise four equal sections; 2–3.5s shade exactly one; 3.5–6.5s hold the model while the teacher explains; 6.5–8s stable final model.
 
 **Negative constraints:** Never shade two sections; never change strip length or section widths; no fifth section; no missing outline; no unequal parts; no camera orbit; no perspective distortion; no generated fraction symbols or captions; no new props or characters.
 
@@ -70,11 +63,7 @@ Create an 8-second polished educational animation matching the attached approved
 **Prompt:**
 Create an 8-second clean, precise educational mathematics animation with a plain uncluttered background and a straight-on orthographic/front-facing camera. Show two complete horizontal rectangular strips side by side, aligned at their left ends with a clear gap. The top strip is exactly 12 units long in the visual scale; the lower strip is exactly 8 units long. Keep their heights identical. Divide each strip into exactly four equal-width sections. This means each section of the 12-unit strip is 3 units long and each section of the 8-unit strip is 2 units long. Shade only the first section of each strip using the same highlight colour. The shaded section on the longer strip must visibly be longer than the shaded section on the shorter strip, in the same 3:2 ratio as their wholes. Keep both complete outer boundaries visible throughout. Do not resize, stretch, shrink or reposition either strip after the comparison begins. The final frame clearly communicates that both selected parts are one quarter of their own whole, but the physical shaded lengths differ. Use stable framing, crisp geometry, consistent outlines and restrained motion.
 
-**Timing intent:**
-- 0–1.5s: reveal both full wholes.
-- 1.5–2.5s: divide each into four equal sections.
-- 2.5–4s: shade one section in each; preserve the 3:2 shaded-length ratio.
-- 4–8s: hold the comparison for inspection and learner thinking.
+**Timing intent:** 0–1.5s reveal both wholes; 1.5–2.5s divide each into four equal sections; 2.5–4s shade one section in each while preserving the 3:2 ratio; 4–8s hold for inspection.
 
 **Negative constraints:** Do not make the shaded segments equal in length. Do not make the two wholes equal in length. Do not divide either strip into unequal sections. Do not crop either strip. Do not change dimensions after labels are added. No 3D perspective, no camera movement, no extra shapes, no generated measurements or text.
 
@@ -88,11 +77,7 @@ Create an 8-second clean, precise educational mathematics animation with a plain
 **Prompt:**
 Create an 8-second polished educational animation in the approved Future Minds classroom visual style. If the teacher appears, use the attached approved teacher reference and preserve her exact recognisable identity and clothing. Show one complete horizontal rectangle in a straight-on front-facing view. At the start, divide the rectangle into exactly four visibly unequal regions and shade only one region. Make the unequal widths obvious; do not call these regions quarters. Hold briefly so a Grade 5 learner can inspect the model. Then smoothly remove the internal dividing lines and redraw the same rectangle, without changing its outer dimensions or position, as exactly four equal-width sections. Shade exactly one of the four equal sections. End on a stable clear view of the full rectangle with four equal parts and one shaded part. Use calm movement, clean geometry, uncluttered background and mobile-safe framing. Do not generate a logo; leave clean space for the original Future Minds logo to be added in editing.
 
-**Timing intent:**
-- 0–2.5s: show four unequal regions and invite the learner to inspect.
-- 2.5–3.5s: reset the internal divisions into four equal sections.
-- 3.5–5.5s: shade one equal section and reinforce the whole/parts idea.
-- 5.5–8s: hold clean space for the recap and original brand logo in post.
+**Timing intent:** 0–2.5s show four unequal regions; 2.5–3.5s reset to four equal sections; 3.5–5.5s shade one equal section; 5.5–8s hold clean space for recap and logo in post.
 
 **Negative constraints:** Do not label unequal regions as quarters. Do not keep unequal partitions in the final model. Do not change the outer rectangle's dimensions. No extra regions, no extra objects, no generated logo, no watermark, no text artifacts, no camera shake.
 
@@ -112,13 +97,13 @@ Use the exact approved narration from `04_script.md`. Record or synthesize it as
 8. Submit the assembled video for G7 production quality review. Do not publish before G7 and G8 approvals.
 
 ## G6 owner review checklist
-- [ ] Four prompts correspond exactly to the four approved storyboard scenes.
-- [ ] Each prompt specifies exactly 8 seconds.
-- [ ] Source-image and character preservation constraints are clear.
-- [ ] Scene 3 geometry is unambiguous (12:8 whole ratio; 3:2 quarter ratio).
-- [ ] Exact text and logo are reserved for post-production.
-- [ ] Negative constraints address common generation failures.
-- [ ] No additional educational claims have been introduced.
+- [x] Four prompts correspond exactly to the four approved storyboard scenes.
+- [x] Each prompt specifies exactly 8 seconds.
+- [x] Source-image and character preservation constraints are clear.
+- [x] Scene 3 geometry is unambiguous (12:8 whole ratio; 3:2 quarter ratio).
+- [x] Exact text and logo are reserved for post-production.
+- [x] Negative constraints address common generation failures.
+- [x] No additional educational claims have been introduced.
 
 ## Approval
 - G1 Brief: Approved by owner.
@@ -126,5 +111,5 @@ Use the exact approved narration from `04_script.md`. Record or synthesize it as
 - G3 Script: Approved by owner.
 - G4 Creative direction: Approved by owner.
 - G5 Storyboard: Approved by owner on 2026-12-05.
-- G6 Generation prompts: Draft; awaiting owner approval.
-- Approved prompt version / commit: pending.
+- G6 Generation prompts: APPROVED by owner on 2026-12-05.
+- Approved prompt version / commit: recorded in Git history for this file.
