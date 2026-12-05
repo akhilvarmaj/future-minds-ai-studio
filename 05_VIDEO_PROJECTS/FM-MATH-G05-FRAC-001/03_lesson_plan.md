@@ -8,7 +8,7 @@
 - Language: English
 - Generation unit: One 8-second clip per scene
 - Scene limit: Maximum 4–5 scenes; choose the actual count based on the topic
-- Status: Draft — requires G2 subject approval and human lesson-plan approval before scriptwriting
+- Status: Lesson plan draft; G2 research approved; G3 script draft created
 
 ## Learning outcomes
 Learners will be able to:
@@ -91,9 +91,9 @@ https://ncert.nic.in/textbook/pdf/eemm102.pdf
 The lesson structure, example dimensions, questions and teaching wording are original Future Minds design choices based on the source concepts. This plan is not a reproduction of the textbook lesson.
 
 ## Approval gates
-- G1 Video brief: Revised; awaiting approval.
-- G2 Subject explanation / research: Pending.
-- G3 Script: Not started.
+- G1 Video brief: Approved by owner on 2026-12-05.
+- G2 Subject explanation / research: Approved by owner on 2026-12-05.
+- G3 Script: Draft created in `04_script.md`; human approval pending.
 - G4 Creative direction: Not started.
 - G5 Storyboard: Not started.
 - G6 Generation prompts: Not started.
