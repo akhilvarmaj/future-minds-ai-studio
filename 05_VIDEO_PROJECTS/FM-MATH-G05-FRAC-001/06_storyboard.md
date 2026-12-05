@@ -96,6 +96,8 @@
 
 **Mathematical geometry:** Use a consistent, front-facing scale with no perspective distortion. Strip A (long whole): exactly 12 cm long × 2 cm high, divided into four equal sections of 3 cm × 2 cm each. Strip B (short whole): exactly 8 cm long × 2 cm high, divided into four equal sections of 2 cm × 2 cm each. Both strips have identical height and a 3:2 total-length ratio. Align their left edges. Shade only the first section of each strip. The shaded quarter of A is 3 cm × 2 cm; the shaded quarter of B is 2 cm × 2 cm. Therefore, shaded quarter A must be exactly 1.5 times as wide as shaded quarter B. Preserve these proportions in every frame; do not scale either strip independently after labels appear.
 
+**Visible measurement labels are required in the scene:** place “12 cm” above or below the full upper strip and “8 cm” above or below the full lower strip. Label each upper section “3 cm” and each lower section “2 cm”, using small, clear, correctly spelled text outside or immediately beneath the section boundaries. Use thin measurement brackets or leader lines so each label is unambiguously associated with the correct whole or section. Keep all labels readable and within mobile-safe margins; never place text over the shaded regions. If the image model cannot render labels accurately, generate clean label-free space and add these exact labels as post-production overlays before approval. Do not prohibit all text in this scene.
+
 | Time | Shot / camera | Visual state and action | Text / audio cue |
 |---|---|---|---|
 | 0.0–0.5s | Straight-on wide close-up, locked | Both complete, unpartitioned strips appear side by side | “Look at these two wholes.” |
