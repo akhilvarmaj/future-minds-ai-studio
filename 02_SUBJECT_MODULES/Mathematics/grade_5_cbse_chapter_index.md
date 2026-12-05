@@ -2,7 +2,7 @@
 
 **Pilot:** CBSE-first, English teaching language  
 **Textbook:** NCERT, *Maths Mela*, Class 5  
-**Status:** Chapters 1–7 inspected from the official English PDFs; chapters 8–15 still require inspection.
+**Status:** Chapters 1–8 inspected from the official English PDFs; chapters 9–15 still require inspection.
 
 ## Chapter list
 
@@ -17,7 +17,7 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 | 5 | Far and Near | Official English PDF inspected; knowledge record updated |
 | 6 | The Dairy Farm | Official English PDF inspected; knowledge record updated |
 | 7 | Shapes and Patterns | Official English PDF inspected; knowledge record updated |
-| 8 | Weight and Capacity | Title cross-checked; chapter content pending |
+| 8 | Weight and Capacity | Official English PDF inspected; knowledge record updated |
 | 9 | Coconut Farm | Title cross-checked; chapter content pending |
 | 10 | Symmetrical Designs | Title cross-checked; chapter content pending |
 | 11 | Grandmother's Quilt | Title cross-checked; chapter content pending |
@@ -44,8 +44,9 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 5. Official English Chapter 4 PDF: https://ncert.nic.in/textbook/pdf/eemm104.pdf
 6. Official English Chapter 5 PDF: https://ncert.nic.in/textbook/pdf/eemm105.pdf
 7. Official English Chapter 6 PDF: https://ncert.nic.in/textbook/pdf/eemm106.pdf
-8. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
-9. Cross-check for chapter titles only: https://www.learncbse.net/ncert-books/class-5/maths/
+8. Official English Chapter 8 PDF: https://ncert.nic.in/textbook/pdf/eemm108.pdf
+9. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
+10. Cross-check for chapter titles only: https://www.learncbse.net/ncert-books/class-5/maths/
 
 ## Copyright and use
 
