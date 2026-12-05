@@ -23,6 +23,10 @@ All examples, stories, diagrams, prompts, practice questions and assessments mus
 | 6 | [Volume with unit cubes](volume_unit_cubes_grade_5_cbse.md) | 3.1–3.2 | Estimate, build, compare and record volume of solid bodies in known units | Draft created |
 | 7 | [Estimation and integrated measurement](estimation_integrated_measurement_grade_5_cbse.md) | 1.6, 3.2 | Estimate–calculate–check across operations, units and measurement contexts; area and perimeter | Draft created |
 
+## Audit status
+
+The seven-module internal desk audit is recorded in [`grade_5_cbse_supplementary_bank_audit.md`](../grade_5_cbse_supplementary_bank_audit.md). One money-estimation answer-key inconsistency was corrected. External subject-expert, primary-educator and owner approvals remain pending; the bank is not yet production-approved.
+
 ## Standard module structure
 
 Each module should contain:
