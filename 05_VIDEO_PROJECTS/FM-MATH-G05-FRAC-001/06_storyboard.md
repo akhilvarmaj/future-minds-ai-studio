@@ -94,7 +94,7 @@
 
 **Composition:** Straight-on comparison view. Two horizontal strips sit side by side, aligned at the left edge, with a visible gap. Strip A is longer than Strip B. Both complete outlines remain in frame for the entire comparison.
 
-**Mathematical geometry:** Use a consistent scale. Strip A total length 12 cm, divided into four equal 3 cm sections. Strip B total length 8 cm, divided into four equal 2 cm sections. The strips therefore have a 3:2 length ratio; shaded quarter A must visibly be longer than shaded quarter B. Do not scale either strip independently after labels appear.
+**Mathematical geometry:** Use a consistent, front-facing scale with no perspective distortion. Strip A (long whole): exactly 12 cm long × 2 cm high, divided into four equal sections of 3 cm × 2 cm each. Strip B (short whole): exactly 8 cm long × 2 cm high, divided into four equal sections of 2 cm × 2 cm each. Both strips have identical height and a 3:2 total-length ratio. Align their left edges. Shade only the first section of each strip. The shaded quarter of A is 3 cm × 2 cm; the shaded quarter of B is 2 cm × 2 cm. Therefore, shaded quarter A must be exactly 1.5 times as wide as shaded quarter B. Preserve these proportions in every frame; do not scale either strip independently after labels appear.
 
 | Time | Shot / camera | Visual state and action | Text / audio cue |
 |---|---|---|---|
