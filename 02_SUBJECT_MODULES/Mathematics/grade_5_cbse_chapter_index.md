@@ -2,7 +2,7 @@
 
 **Pilot:** CBSE-first, English teaching language  
 **Textbook:** NCERT, *Maths Mela*, Class 5  
-**Status:** Chapters 1–3 inspected from the official English PDFs; chapters 4–15 still require inspection.
+**Status:** Chapters 1–4 inspected from the official English PDFs; chapters 5–15 still require inspection.
 
 ## Chapter list
 
@@ -13,7 +13,7 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 | 1 | We the Travellers — I | Official English PDF inspected; knowledge record updated |
 | 2 | Fractions | Official English PDF inspected; knowledge record updated; reconcile separate topic record |
 | 3 | Angles as Turns | Official English PDF inspected; knowledge record updated |
-| 4 | We the Travellers — II | Title cross-checked; chapter content pending |
+| 4 | We the Travellers — II | Official English PDF inspected; knowledge record updated |
 | 5 | Far and Near | Title cross-checked; chapter content pending |
 | 6 | The Dairy Farm | Title cross-checked; chapter content pending |
 | 7 | Shapes and Patterns | Title cross-checked; chapter content pending |
@@ -41,8 +41,9 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 2. Official English Chapter 1 PDF: https://ncert.nic.in/textbook/pdf/eemm101.pdf
 3. Official English Chapter 2 PDF: https://ncert.nic.in/textbook/pdf/eemm102.pdf
 4. Official English Chapter 3 PDF: https://ncert.nic.in/textbook/pdf/eemm103.pdf
-5. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
-6. Cross-check for chapter titles only: https://www.learncbse.net/ncert-books/class-5/maths/
+5. Official English Chapter 4 PDF: https://ncert.nic.in/textbook/pdf/eemm104.pdf
+6. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
+7. Cross-check for chapter titles only: https://www.learncbse.net/ncert-books/class-5/maths/
 
 ## Copyright and use
 
