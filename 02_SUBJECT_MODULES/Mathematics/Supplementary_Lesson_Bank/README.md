@@ -21,7 +21,7 @@ All examples, stories, diagrams, prompts, practice questions and assessments mus
 | 4 | [Fractions in collections and operations](fractions_collections_operations_grade_5_cbse.md) | 4.5–4.7 | Part of a collection, fraction operations and contextual reasoning by proficiency level | Draft created |
 | 5 | [Money and denominations](money_denominations_grade_5_cbse.md) | 3.4 | Compose amounts, compare denominations, totals and change | Draft created |
 | 6 | [Volume with unit cubes](volume_unit_cubes_grade_5_cbse.md) | 3.1–3.2 | Estimate, build, compare and record volume of solid bodies in known units | Draft created |
-| 7 | Estimation and integrated measurement | 1.6, 3.2 | Estimate–calculate–check across operations and measurement contexts | Not started |
+| 7 | [Estimation and integrated measurement](estimation_integrated_measurement_grade_5_cbse.md) | 1.6, 3.2 | Estimate–calculate–check across operations, units and measurement contexts; area and perimeter | Draft created |
 
 ## Standard module structure
 
