@@ -21,6 +21,9 @@ Include every applicable item directly in the written prompt:
 - Classroom/background identity, camera angle, shot size, framing, perspective, lighting, furniture and prop constraints.
 - Exact object geometry and physical dimensions, including width, height, length, thickness, section count, spacing, ratios, alignment, and shaded/selected regions.
 - If measurements are part of the teaching objective, make the required measurement labels visibly present in the static image or explicitly schedule them as post-production overlays. Do not both require visible measurements and prohibit text in the same prompt. State exact label wording, units, placement, and which object/segment each label belongs to.
+- Apply an explicit occlusion/visibility audit to every required label and object: no hand, arm, body, prop, border, watermark, UI badge, crop, or other element may cover any part of it. Keep labels in reserved clear zones, not merely near the correct object.
+- For repeated labels (for example, one dimension label per section), specify the exact expected count and verify every instance individually. A label set is incomplete if even one required instance is missing or obscured.
+- Specify character hand/arm placement relative to the diagram and labels. Keep pointing gestures in a separate clear area; never let a gesture overlap measurement brackets, text, section boundaries, or the model itself.
 - Mathematical formulas and expected values where the scene teaches mathematics.
 - Exact dialogue, language, pronunciation/delivery direction, audio constraints, and time-coded action/dialogue schedule. Use 500 ms beats when requested or useful; ensure the spoken line realistically fits the clip.
 - On-screen text/captions policy, including what must not be generated and what will be composited in post-production.
