@@ -1,6 +1,21 @@
 # Education Standards
 
-This folder defines teaching and communication standards across grade bands.
+This folder defines the teaching, curriculum-alignment, language, assessment, and source-verification standards used by all Future Minds educational agents.
+
+## Confirmed operating choices
+
+- **Curricula:** CBSE, ICSE, and Karnataka State Board.
+- **Primary teaching language:** English.
+- **Grade coverage:** Grades 1–10.
+- **Curriculum handling:** Maintain three distinct curriculum profiles. Never merge board-specific requirements into one assumed syllabus.
+- **Coverage rule:** A topic is marked applicable to a board and grade only after its current official curriculum/textbook source has been checked.
+
+## Architecture documents
+
+- `curriculum_architecture.md` — how the three curricula are represented and used.
+- `topic_knowledge_template.md` — standard structure for every topic record.
+- `teaching_and_assessment_standards.md` — common learning-design rules.
+- `curriculum_profiles/` — separate CBSE, ICSE, and Karnataka State Board evidence records.
 
 ## Grade-band guidance
 
@@ -23,17 +38,21 @@ This folder defines teaching and communication standards across grade bands.
 ### Grades 9–10
 - Support deeper reasoning and multi-step explanations.
 - Use precise terminology and show working where relevant.
-- Confirm board, syllabus, and academic year before making curriculum-specific claims.
+- Confirm board, syllabus version, and academic year before making curriculum-specific claims.
 
 ## Mandatory checks
 
-- Identify grade and learner starting level.
-- Identify board/curriculum when the video is intended to teach a prescribed academic topic.
-- Define learning outcomes before writing the script.
-- Check terminology, examples, calculations, and diagrams.
+- Identify grade, board, academic year, and learner starting level for prescribed academic content.
+- Define measurable learning outcomes before writing the script.
+- Check terminology, examples, calculations, diagrams, and expected depth.
 - Avoid presenting uncertain or disputed information as settled fact.
 - Include a short understanding check when suitable.
+- Route unresolved curriculum conflicts to the Subject Expert and Pedagogy & Fact Checker.
 
 ## Source discipline
 
-Record references for factual or syllabus-specific claims. If no reliable source has been supplied or verified, flag the claim for review rather than inventing a citation.
+Record references for factual or syllabus-specific claims. Prefer current official board curriculum documents and prescribed textbooks. If no reliable source has been supplied or verified, flag the claim for review rather than inventing a citation.
+
+## Language standard
+
+English is the default language for narration, on-screen text, worksheets, and scripts. Preserve correct subject terminology. Do not translate technical terms unnecessarily or mix languages unless a project explicitly requests it.
