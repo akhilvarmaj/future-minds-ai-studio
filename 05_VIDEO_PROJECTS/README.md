@@ -29,6 +29,6 @@ Keep generated video and high-resolution media in approved external storage when
 - `FM-MATH-G05-FRAC-001/04_script.md` — four-scene, 32-second script with 500 ms beat timing; G3 approved by owner on 2026-12-05.
 - `FM-MATH-G05-FRAC-001/05_creative_direction.md` — G4 creative direction approved by owner on 2026-12-05.
 - `FM-MATH-G05-FRAC-001/06_storyboard.md` — G5 storyboard approved by owner on 2026-12-05.
-- `FM-MATH-G05-FRAC-001/07_generation_prompts.md` — G6 generation prompt package draft; owner approval pending.
+- `FM-MATH-G05-FRAC-001/07_generation_prompts.md` — G6 generation prompt package approved by owner on 2026-12-05.
 
-Status: G1–G5 complete. G6 generation prompts are ready for owner review. Video generation and later production gates have not started.
+Status: G1–G6 complete. Next: generate four independent 8-second clips using the approved prompts and original reference assets. G7 quality review begins after the generated clips and assembled edit are supplied. G8 publishing remains pending.
