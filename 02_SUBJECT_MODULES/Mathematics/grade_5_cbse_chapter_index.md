@@ -44,13 +44,16 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 5. Official English Chapter 4 PDF: https://ncert.nic.in/textbook/pdf/eemm104.pdf
 6. Official English Chapter 5 PDF: https://ncert.nic.in/textbook/pdf/eemm105.pdf
 7. Official English Chapter 6 PDF: https://ncert.nic.in/textbook/pdf/eemm106.pdf
-8. Official English Chapter 8 PDF: https://ncert.nic.in/textbook/pdf/eemm108.pdf
-9. Official English Chapter 9 PDF: https://ncert.nic.in/textbook/pdf/eemm109.pdf
-10. Official English Chapter 10 PDF: https://ncert.nic.in/textbook/pdf/eemm110.pdf
-11. Official English Chapter 11 PDF: https://ncert.nic.in/textbook/pdf/eemm111.pdf
-12. Official English Chapter 12 PDF: https://ncert.nic.in/textbook/pdf/eemm112.pdf
-13. Official English Chapter 13 PDF: https://ncert.nic.in/textbook/pdf/eemm113.pdf\n14. Official English Chapter 14 PDF: https://ncert.nic.in/textbook/pdf/eemm114.pdf\n15. Official English Chapter 15 PDF: https://ncert.nic.in/textbook/pdf/eemm115.pdf\n16. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
-17. Cross-check for chapter titles only: https://www.learncbse.net/ncert-books/class-5/maths/
+8. Official English Chapter 7 PDF: https://ncert.nic.in/textbook/pdf/eemm107.pdf
+9. Official English Chapter 8 PDF: https://ncert.nic.in/textbook/pdf/eemm108.pdf
+10. Official English Chapter 9 PDF: https://ncert.nic.in/textbook/pdf/eemm109.pdf
+11. Official English Chapter 10 PDF: https://ncert.nic.in/textbook/pdf/eemm110.pdf
+12. Official English Chapter 11 PDF: https://ncert.nic.in/textbook/pdf/eemm111.pdf
+13. Official English Chapter 12 PDF: https://ncert.nic.in/textbook/pdf/eemm112.pdf
+14. Official English Chapter 13 PDF: https://ncert.nic.in/textbook/pdf/eemm113.pdf
+15. Official English Chapter 14 PDF: https://ncert.nic.in/textbook/pdf/eemm114.pdf
+16. Official English Chapter 15 PDF: https://ncert.nic.in/textbook/pdf/eemm115.pdf\n17. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
+18. Cross-check for chapter titles only: https://www.learncbse.net/ncert-books/class-5/maths/
 
 ## Copyright and use
 
