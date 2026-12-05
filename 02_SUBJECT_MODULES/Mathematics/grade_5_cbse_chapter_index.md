@@ -52,7 +52,8 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 13. Official English Chapter 12 PDF: https://ncert.nic.in/textbook/pdf/eemm112.pdf
 14. Official English Chapter 13 PDF: https://ncert.nic.in/textbook/pdf/eemm113.pdf
 15. Official English Chapter 14 PDF: https://ncert.nic.in/textbook/pdf/eemm114.pdf
-16. Official English Chapter 15 PDF: https://ncert.nic.in/textbook/pdf/eemm115.pdf\n17. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
+16. Official English Chapter 15 PDF: https://ncert.nic.in/textbook/pdf/eemm115.pdf
+17. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
 18. Cross-check for chapter titles only: https://www.learncbse.net/ncert-books/class-5/maths/
 
 ## Copyright and use
