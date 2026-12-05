@@ -5,8 +5,9 @@
 - Grade: 5
 - Subject: Mathematics
 - Curriculum track: CBSE-first pilot
-- Duration: 60–90 seconds (proposed)
 - Language: English
+- Generation unit: One 8-second clip per scene
+- Scene limit: Maximum 4–5 scenes; choose the actual count based on the topic
 - Status: Draft — requires G2 subject approval and human lesson-plan approval before scriptwriting
 
 ## Learning outcomes
@@ -29,36 +30,31 @@ Keep the spoken definition simple. Do not overload the opening video with numera
 - Large labels: “Whole A”, “Whole B”, “1 out of 4 equal parts”.
 - Optional teacher and two learner characters from the approved Future Minds asset set.
 
-## Teaching sequence
+## Flexible scene plan
+Each numbered scene is designed as a separate 8-second generated clip. This topic can be taught in 4 scenes (32 seconds); use a fifth only if the understanding check needs its own visual beat. The scene count is not a fixed duration template.
 
-### 1. Hook — What is one quarter? (0–10 sec)
-Show a complete paper strip. Teacher asks: “If I share this strip into four equal parts, what could one part be called?”
-Visual: The strip remains whole first; then four equal sections appear.
+### Scene 1 — Hook and identify the whole (8 sec)
+Show a complete paper strip. Teacher asks: “What if we share this strip into four equal parts?”
+Visual: Keep the complete strip visible before any divisions appear.
 
-### 2. Make equal parts visible (10–25 sec)
-Teacher: “A fraction tells us about equal parts of a whole. The parts must be equal.”
-Visual: Four equal sections receive clear separators. Highlight one section.
+### Scene 2 — Equal parts (8 sec)
+Teacher: “A fraction describes equal parts of a whole.”
+Visual: Divide the strip into four equal sections and highlight one section.
 On-screen text: “4 equal parts”; then “1 of the 4 parts”.
 
-### 3. The whole matters (25–55 sec)
-Show a second strip that is shorter than the first. Divide both strips into four equal sections and shade one section in each.
-Teacher: “Both shaded pieces are one quarter of their own whole. But are the shaded pieces the same length?”
-Pause for learner response.
-Teacher: “No. The wholes are different sizes. So one quarter of a larger whole can be larger than one quarter of a smaller whole.”
-Visual: Align the strips at the left edge; use a subtle length comparison.
+### Scene 3 — The whole matters (8 sec)
+Show a second, shorter strip. Divide both strips into four equal parts and shade one part in each.
+Teacher: “Both are one quarter of their own whole. Are the shaded pieces the same size?”
+Visual: Align strips at the left edge and compare the shaded lengths. Teacher concludes: “No. The wholes are different sizes.”
 
-### 4. Understanding check (55–75 sec)
-Show a shape divided into four unequal regions with one region shaded.
-Teacher asks: “Can we call this one quarter just because there are four pieces?”
-Expected response: “No. The parts are not equal.”
-Reveal: “A fraction model needs equal parts.”
+### Scene 4 — Check and recap (8 sec)
+Show a shape divided into four unequal regions, with one region shaded.
+Teacher asks: “Are these quarters?” Then reveal: “No. The parts are not equal.”
+Close with a concise recap: “Find the whole. Make equal parts. Then name the fraction.”
 
-### 5. Recap (75–90 sec)
-Teacher: “Remember: identify the whole, make equal parts, then describe the part.”
-On-screen text:
-1. Find the whole.
-2. Divide it into equal parts.
-3. Name the part.
+### Optional Scene 5 — Learner response (8 sec)
+Use only if the video needs a separate pause-and-answer interaction.
+Show a new whole divided into equal parts. Ask the learner to identify the whole and the shaded fraction. Do not add this scene merely to increase runtime.
 
 ## Assessment / evidence of learning
 Ask the learner:
@@ -79,6 +75,8 @@ Success criterion: Learner correctly identifies the whole and explains equal par
 - “The shaded part alone tells us the fraction.” → Restore the outline of the whole and identify the reference whole.
 
 ## Production guidance
+- Treat each scene as a separate 8-second generation job.
+- Keep one primary teaching action per scene; avoid cramming multiple explanations into an 8-second clip.
 - Keep both complete wholes visible while discussing the shaded parts.
 - Do not crop away the unshaded portions.
 - Use equal partitions; avoid perspective distortion that makes equal parts appear unequal.
@@ -93,7 +91,7 @@ https://ncert.nic.in/textbook/pdf/eemm102.pdf
 The lesson structure, example dimensions, questions and teaching wording are original Future Minds design choices based on the source concepts. This plan is not a reproduction of the textbook lesson.
 
 ## Approval gates
-- G1 Video brief: Pending.
+- G1 Video brief: Revised; awaiting approval.
 - G2 Subject explanation / research: Pending.
 - G3 Script: Not started.
 - G4 Creative direction: Not started.
