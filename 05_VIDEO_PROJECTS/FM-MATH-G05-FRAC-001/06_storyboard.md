@@ -136,37 +136,53 @@ For the video version, animate the teacher from the approved still's existing op
 **Frame checks:** A quarter of 12 cm is 3 cm; a quarter of 8 cm is 2 cm. Shaded sections must not be equal in physical length. Never crop either strip or distort the scale.
 
 ## Scene 4 — Check the misconception and recap (0:24–0:32)
-**Teaching action:** Physically erase the incorrect unequal partition, redraw four equal parts with chalk, shade one part, and write the day's takeaway freshly on the chalkboard.
+**Teaching action:** The teacher physically erases the incorrect internal boundaries, redraws exactly three equal vertical dividers inside the same whole, shades one of the four equal parts, and writes the three key takeaways freshly on the board. Duration remains exactly 8 seconds; do not extend the clip.
 
-**Composition:** One continuous, straight-on classroom shot. Preserve the approved classroom, teacher and two students. Frame enough chalkboard width for the fraction model on the left and the handwritten takeaway on the right. The teacher must not obscure either area.
+**Composition:** One continuous, straight-on, locked classroom shot. Use the approved teacher, two students and classroom references. Keep the fraction rectangle on the left half of the chalkboard and reserve the right half for the handwritten takeaway. Frame the teacher's full writing arm, hand, chalk/duster contact and both board areas throughout. Teacher's body must not block the model or completed writing.
 
-**Opening model (P03):** One rectangle with exactly four visibly unequal regions and one shaded region. The outer rectangle boundary must remain intact throughout the erasing action.
+**Opening model (P03):** One horizontal rectangle with a continuous outer boundary and exactly four visibly unequal regions, created by three internal vertical lines at visibly uneven positions. One region is shaded. Do not add horizontal dividers.
 
-**Final model (P04):** The same rectangle, same size and position, with exactly three evenly spaced vertical internal lines creating four equal-width sections. No horizontal line and no extra divisions. Shade exactly one of the four equal sections.
+**Erasing action:** The teacher uses a real chalkboard duster. She erases only the three internal vertical dividers and the old shading, using three deliberate vertical wipe strokes from the top border to the bottom border of the rectangle. Preserve the complete outer rectangle boundary. The duster must visibly touch the board; the chalk marks disappear progressively behind it. No digital fade, morph, dissolve or automatic replacement.
 
-**Fresh chalkboard takeaway:** The teacher must physically write these exact three lines in chalk, freshly during this clip:
-1. “Find the whole”
-2. “Make equal parts”
-3. “Name the fraction”
+**Redrawing action:** The teacher uses chalk and draws exactly three new vertical lines inside the unchanged outer rectangle. Each line starts exactly on the top border and ends exactly on the bottom border. Draw them one at a time, from left to right, with equal spacing: each divider is at 25%, 50% and 75% of the rectangle's internal width. This creates exactly four equal-width vertical sections. Each line must visibly grow from the chalk tip as the hand travels from top to bottom. No horizontal line, no partial line, no extra line, no line extending outside the outer boundary. The outer rectangle must not move, resize or change shape.
 
-Do not pre-place or digitally animate the takeaway. Keep the final equal-part diagram visible on the left while the teacher writes the takeaway on the right. Reserve that right-side board area from the opening frame.
+**Shading:** Use chalk to shade only the first section with a few clear diagonal strokes. Keep the other three sections unshaded. The final diagram must show exactly four equal parts and one shaded part.
 
-| Time | Camera / visual action | Unified dialogue, expression and gesture |
-|---|---|---|
-| 0.0–1.2s | Locked straight-on view. Teacher gestures towards the four unequal regions without covering them. | Teacher asks, “Are these quarters?” with a curious expression; lip movement and open-palm gesture align to the question. |
-| 1.2–2.3s | Teacher turns to the board, picks up the duster and physically erases only the three unequal internal dividing lines. Preserve the outer rectangle boundary. | Teacher says, “No. The parts must be equal.” The corrective expression and speech align; the erasing action begins on “No” and continues as she explains. |
-| 2.3–4.0s | Teacher takes chalk and physically draws three evenly spaced vertical lines inside the unchanged outer rectangle. Each line appears progressively from the chalk tip. No horizontal line. Exactly four equal vertical sections result. | The teacher finishes “...must be equal” while drawing. Her gaze follows the chalk tip; natural mouth movement matches speech. |
-| 4.0–4.4s | Teacher shades exactly one of the four equal sections with chalk. Keep the other three unshaded. | No new dialogue; a brief natural pause. |
-| 4.4–7.4s | The final four-equal-part model remains visible on the left. Teacher writes the three takeaway lines freshly, one after another, in the reserved right-side board area. Show chalk contact and progressive handwriting. | Teacher says, in sync with each written line: “Find the whole. Make equal parts. Name the fraction.” Each phrase is spoken as its corresponding line is written. |
-| 7.4–8.0s | Teacher steps slightly aside, leaving both the completed diagram and all three handwritten lines unobstructed. Hold a stable final frame. | No dialogue. Teacher gives a small confirming nod; students remain attentive. |
+**Fresh handwritten key takeaways:** After completing the diagram, the teacher writes these exact three lines by hand in chalk in the reserved right-side board area:
+- Find the whole
+- Make equal parts
+- Name the fraction
 
-**Writing legibility:** Use neat, simple, large chalk handwriting. Write one line at a time from left to right. Do not let the teacher's hand or body cover the completed lines. The complete takeaway must be readable in the final frame.
+Write large, simple, legible classroom handwriting. Each word must be formed progressively by the chalk tip touching the board. Do not pre-render, digitally animate, overlay, or reveal the text automatically. Keep the final equal-part rectangle visible on the left while writing. In the final frame, all three lines must be readable and unobstructed.
 
-**Audio:** Natural Indian English female teacher voice. Exact dialogue: “Are these quarters? No. The parts must be equal. Find the whole. Make equal parts. Name the fraction.” Do not add or paraphrase words. Natural speaking pace; do not rush the three takeaway phrases.
+## Unified 8-second performance timeline
+All spoken words, lip movements, gaze, expressions, arm movements, hand movements and chalk actions share this single timeline. Gestures must be synchronized to the spoken phrase, not animated on an independent track.
 
-**Branding:** Use the supplied original Future Minds logo only as a post-production asset in the final edit, if there is a clean reserved area. Never reproduce the generated logo. Do not generate subtitles or digital board text.
+| Time | Exact spoken phrase and synchronized physical performance |
+|---|---|
+| 0.0–1.0s | Teacher faces the students, raises eyebrows slightly and asks, “Are these quarters?” On “these”, her right open palm turns towards the unequal regions; on “quarters”, she briefly indicates the uneven sections without covering them. Lip sync matches the question. |
+| 1.0–2.2s | Teacher turns eyes and shoulders to the board, brings the duster to the first internal line, and says, “No. They must be equal.” On “No”, begin the first wipe. Make three fast but controlled vertical duster strokes, each from top border to bottom border, removing all three unequal internal lines and the old shading. Keep the outer rectangle untouched. |
+| 2.2–4.5s | Teacher takes/uses chalk in the same right hand and says, “Four equal parts.” Draw three complete vertical lines from top edge to bottom edge, left to right, at 25%, 50% and 75% of the rectangle width. Each stroke is continuous and visibly follows the chalk tip. On “equal”, complete the evenly spaced divisions. Then make a few diagonal chalk strokes inside the first section only. Her eyes follow the chalk tip; the left hand stays relaxed and clear of the board. |
+| 4.5–7.5s | Teacher shifts to the reserved right-side board area and says the three takeaway phrases in order: “Find the whole. Make equal parts. Name the fraction.” Write each phrase on its own line as it is spoken. Chalk tip remains in contact with the board while forming the words. Use brisk, practiced but readable handwriting; do not substitute digital text. Keep the completed fraction diagram visible on the left. |
+| 7.5–8.0s | Teacher moves her writing hand clear of the board and steps slightly aside. Hold the final composition: four equal vertical parts, one shaded part, and all three handwritten takeaway lines. Teacher looks towards students with a small confirming expression. No more dialogue. |
 
-**Frame checks:** Opening model has exactly four unequal regions. Teacher physically erases the internal unequal boundaries, preserves the outer rectangle, and physically redraws exactly three evenly spaced vertical lines. Final model has exactly four equal regions and one shaded part. The takeaway is physically handwritten on the board in three lines. No horizontal divider, no digital text animation, no extra regions.
+**Performance and hand-motion requirements:**
+- Use the teacher's right hand for duster, chalk drawing, shading and writing; do not switch hands mid-action.
+- Show a believable transition from duster to chalk. Keep both tools within reach on the board ledge; no searching or fumbling.
+- Wrist, elbow and shoulder must move naturally. Chalk/duster must make visible physical contact with the board.
+- The hand must follow each line from its start point to endpoint. No floating hand, no line appearing before contact, no line drawn in mid-air.
+- The three redrawn dividers must be vertical, straight, parallel and equally spaced. The top and bottom endpoints must meet the rectangle's borders exactly.
+- Never let the hand or body obscure the already completed model or the takeaway for longer than the instant needed to write.
+- Students stay seated and attentive, with only subtle natural head/eye movements and hands resting on the table.
+- Natural blinking, facial expression and breathing. No robotic stillness, exaggerated gestures, extra fingers or duplicated limbs.
+
+**Exact audio dialogue:** “Are these quarters? No. They must be equal. Four equal parts. Find the whole. Make equal parts. Name the fraction.” Natural Indian English female teacher voice. No additional narration, student speech or filler words. Dialogue must fit the 8-second clip at a brisk but intelligible pace. Do not accelerate the voice unnaturally. Lip movement must match every phrase. Each relevant hand action begins with its spoken cue and finishes before the next teaching action.
+
+**Branding and text:** Do not generate subtitles, captions, floating text or a recreated logo. The three key takeaway lines are physical chalk writing on the board. Add the exact supplied original Future Minds logo in post-production only if a clean space remains; never use the generated logo from the reference image.
+
+**Strict negative constraints:** No camera cuts or movement; no automatic diagram morphing; no horizontal divider; no extra or missing internal lines; no unequal final sections; no multiple shaded sections; no erasing the outer rectangle; no changing the rectangle's size or position; no digital text animation; no pre-existing takeaway text; no hand crossing or covering the diagram while explaining; no watermarks, sparkles or added objects.
+
+**Final-frame validation:** Exactly one intact outer rectangle; exactly three straight, parallel, equally spaced vertical internal lines; exactly four equal-width sections; exactly one shaded section; three freshly handwritten takeaway lines on the right; all content readable and unobstructed. Actual duration exactly 8 seconds. If the model cannot complete the physical writing legibly at this pace, do not fake it with instant text—flag the limitation for review.
 ## Editing and assembly notes
 1. Generate four separate 8-second clips, not one continuous generation.
 2. Use approved reference assets and consistent prompt descriptions for every clip.
