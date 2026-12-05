@@ -10,7 +10,7 @@
 
 This pilot uses:
 1. CBSE's SAFAL Mathematics Assessment Framework Handbook for Grade 5 competencies.
-2. NCERT's Grade 5 textbook `गणित मेला`, first edition January 2026, as a supplementary Grade 5 textbook reference. The inspected PDF is the Hindi edition.
+2. NCERT's Grade 5 English textbook *Maths Mela*, Reprint 2026–27, as a supplementary Grade 5 textbook reference. The 15 official English chapter PDFs are listed in the chapter index.
 
 The SAFAL handbook is an assessment framework, not a complete annual syllabus. The NCERT source inspected for the chapter library is the official English *Maths Mela*, Grade 5, reprint 2026–27, through the 15 chapter PDFs listed in the chapter index. The Hindi edition is not the source for the English chapter records. The textbook is a reference source, not proof that every CBSE school prescribes this exact book.
 
