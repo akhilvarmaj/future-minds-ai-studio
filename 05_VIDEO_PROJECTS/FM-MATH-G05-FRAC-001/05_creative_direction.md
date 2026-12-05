@@ -6,7 +6,7 @@
 - Language: English
 - Approved script: `04_script.md`
 - Planned structure: 4 scenes × 8 seconds = 32 seconds
-- Status: G4 creative direction draft — human approval required
+- Status: G4 creative direction — approved by owner on 2026-12-05
 
 ## Creative objective
 Make the meaning of a fraction understandable through clear, physical-looking visual demonstrations. The learner should always understand what the whole is before attention moves to its parts.
@@ -94,5 +94,5 @@ Make the meaning of a fraction understandable through clear, physical-looking vi
 - G1 Brief: Approved by owner.
 - G2 Research: Approved by owner.
 - G3 Script: Approved by owner on 2026-12-05.
-- G4 Creative direction: Draft; pending owner approval.
-- Approved version / commit:
+- G4 Creative direction: Approved by owner on 2026-12-05.
+- Approved version / commit: recorded in Git history for this file.
