@@ -7,7 +7,7 @@
 - Planned scenes: 4
 - Clip duration: 8 seconds per scene
 - Total planned runtime: 32 seconds
-- Status: G3 draft — human script approval required
+- Status: G3 approved by owner on 2026-12-05
 
 ## Script rules
 - Each scene is generated as a separate 8-second clip.
@@ -165,5 +165,5 @@
 ## Approval
 - G1 Brief: Approved by owner.
 - G2 Research: Approved by owner on 2026-12-05.
-- G3 Script: Draft created; pending human review and approval.
-- Approved script version / commit:
+- G3 Script: APPROVED by owner on 2026-12-05.
+- Approved script version / commit: da1cdc1d53e433ae6bf6c9b0ff6f6da258b9e7dd.
