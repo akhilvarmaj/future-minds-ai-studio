@@ -89,6 +89,18 @@
 
 **Frame checks:** Four equal-width sections; exactly one shaded; no change to whole dimensions; correct fraction notation.
 
+### Scene 3 video performance direction — natural teacher gestures
+For the video version, animate the teacher from the approved still's existing open-palm pointing pose. The gesture must be deliberate and synchronized to the comparison, not frozen and not exaggerated:
+- Begin with the existing open-palm pose; keep the hand in the clear chalkboard area to the right of the strips.
+- While referring to the 12 cm whole, gently indicate the upper strip and make a small wrist/forearm movement along its four equal sections.
+- Briefly emphasize the upper shaded 3 cm quarter without touching or crossing any measurement bracket or label.
+- Smoothly lower the forearm through the empty space to indicate the lower 8 cm whole and its shaded 2 cm quarter.
+- Make one restrained comparison gesture between the two shaded sections, keeping the hand to the right of the diagram.
+- Finish in a relaxed open-palm teaching pose beside the strips.
+- The teacher's other hand remains relaxed near her waist. Maintain natural eye contact with the students, with brief glances at the upper and lower strips.
+- The hand path must never cross either strip, any of the ten labels, any bracket, or the fourth lower “2 cm” label. No pointing finger over text. No sudden arm movement, hand morphing, extra fingers, duplicated limbs, or robotic freezing.
+- Both students remain seated, attentive, and still apart from subtle natural head movement; hands remain on the table.
+
 ## Scene 3 — The whole matters (0:16–0:24)
 **Teaching action:** Compare one quarter of two differently sized wholes.
 
