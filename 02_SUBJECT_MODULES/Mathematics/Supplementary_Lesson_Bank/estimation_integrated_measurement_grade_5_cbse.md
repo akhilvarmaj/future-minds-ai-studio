@@ -246,7 +246,7 @@ This is a perimeter calculation, not an area calculation.
 1. Estimate 3,184 + 2,745 to the nearest hundred. Then calculate the exact sum.
 2. Estimate 7,960 − 3,125 using convenient hundreds or thousands. Explain your choice.
 3. Estimate 39 × 8 by replacing 39 with a nearby convenient number. Then calculate exactly.
-4. Estimate 2,397 ÷ 6 using a compatible number. Check the exact quotient.
+4. Estimate 2,394 ÷ 6 using a compatible number. Check the exact quotient.
 5. Choose a suitable unit for the distance from your classroom to the school gate. Explain why.
 6. Estimate the mass of a labelled 1 kg packet and compare your estimate with the label.
 7. A rectangular notice board is 9 grid squares long and 3 grid squares wide. Find its area in square-grid units.
@@ -264,7 +264,7 @@ This is a perimeter calculation, not an area calculation.
 1. Estimate: 3,200 + 2,700 = about 5,900; exact: 5,929.
 2. One estimate: 8,000 − 3,100 = about 4,900; exact: 4,835.
 3. Estimate: 40 × 8 = about 320; exact: 312.
-4. Estimate: 2,400 ÷ 6 = about 400; exact: 2,397 ÷ 6 = 399.5. This item requires a discussion of a half-unit result; if only whole-object sharing is intended, change the dividend to 2,394, which divides exactly to 399.
+4. Estimate: 2,400 ÷ 6 = about 400; exact: 2,394 ÷ 6 = 399.
 5. Accept a sensible unit with a reason; actual distance depends on the school layout.
 6. Use a labelled 1 kg packet; compare measured/labelled mass with the learner's estimate.
 7. 9 × 3 = 27 square-grid units.
@@ -274,7 +274,7 @@ This is a perimeter calculation, not an area calculation.
 11. Accept a method that uses visible rows/columns or partial squares and explains the estimate.
 12. Learners need the circumference relationship/formula and a value for π or an explicitly supplied approximation; this is a prerequisite discussion, not an assumed L3 outcome.
 
-**Answer-guide correction note:** Question 4 is intentionally flagged for revision if the assessment expects an integer count. Preferred classroom version: “2,394 pencils shared equally among 6 schools” → estimate 2,400 ÷ 6 = 400; exact 2,394 ÷ 6 = 399. This revised version should replace Question 4 before student use.
+
 
 ## 8. Suggested video lessons
 
