@@ -8,7 +8,7 @@
 - Format: 4 independently generated clips, exactly 8 seconds each
 - Total runtime: 32 seconds
 - Timing grid: 500 ms beats
-- Status: G5 storyboard draft — owner approval required
+- Status: G5 storyboard — approved by owner on 2026-12-05
 
 ## Global storyboard rules
 - Use only approved Future Minds teacher/child references if characters are visible, and preserve their identities and clothing.
@@ -157,19 +157,19 @@
 7. Review the assembled 32-second cut for mathematical accuracy, visual continuity, audio clarity and mobile readability.
 
 ## G5 owner review checklist
-- [ ] Scene count and durations are correct: four independent 8-second clips.
-- [ ] Scene 1 establishes the whole before partitioning.
-- [ ] Scene 2 has four equal sections and exactly one shaded section.
-- [ ] Scene 3 uses 12 cm and 8 cm wholes with quarter lengths 3 cm and 2 cm.
-- [ ] Scene 4 clearly contrasts unequal regions with equal fractional parts.
-- [ ] Approved characters, classroom and logo constraints are respected.
-- [ ] Camera, text placement and mobile-safe composition are clear.
-- [ ] No additional teaching claims or off-script concepts have been introduced.
+- [x] Scene count and durations are correct: four independent 8-second clips.
+- [x] Scene 1 establishes the whole before partitioning.
+- [x] Scene 2 has four equal sections and exactly one shaded section.
+- [x] Scene 3 uses 12 cm and 8 cm wholes with quarter lengths 3 cm and 2 cm.
+- [x] Scene 4 clearly contrasts unequal regions with equal fractional parts.
+- [x] Approved characters, classroom and logo constraints are respected.
+- [x] Camera, text placement and mobile-safe composition are clear.
+- [x] No additional teaching claims or off-script concepts have been introduced.
 
 ## Approval
 - G1 Brief: Approved by owner on 2026-12-05.
 - G2 Research: Approved by owner on 2026-12-05.
 - G3 Script: Approved by owner on 2026-12-05.
 - G4 Creative direction: Approved by owner on 2026-12-05.
-- G5 Storyboard: Draft; awaiting owner approval.
-- Approved storyboard version / commit: pending.
+- G5 Storyboard: APPROVED by owner on 2026-12-05.
+- Approved storyboard version / commit: recorded in Git history for this file.
