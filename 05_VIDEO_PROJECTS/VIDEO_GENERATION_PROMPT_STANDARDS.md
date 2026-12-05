@@ -34,6 +34,21 @@ Include every applicable item directly in the written prompt:
 
 Do not omit relevant requirements for brevity. If a critical detail is unknown or ambiguous, ask one focused question instead of assuming.
 
+## Natural character performance and gesture direction
+
+Every video prompt must describe purposeful, natural character behavior rather than only saying “move naturally” or freezing characters in place.
+
+- Specify the exact character who moves, which hand/arm moves, the starting pose, target area, movement path, timing, and ending pose.
+- Tie gestures to the spoken teaching point: indicate the relevant object first, emphasize the relevant feature, then return to a relaxed teaching pose.
+- Use controlled shoulder, elbow, forearm, wrist, head, eye and facial movements appropriate to the action. Avoid robotic stillness and exaggerated acting.
+- Keep gestures anatomically plausible, with stable hand shape, correct finger count, natural wrist angles and no duplicated or morphing limbs.
+- Define the non-moving hand and body posture where needed; specify what students do while the teacher speaks.
+- Maintain natural eye contact with learners for most of the explanation, with brief purposeful glances towards the teaching aid.
+- Keep hands, arms, body and props outside reserved text, measurement-label, bracket and diagram zones. Gestures must never occlude critical instructional content.
+- Include a time-coded gesture plan aligned with dialogue. Do not leave gesture timing to the video model's guess.
+- State the final pose and ensure the final frame remains compositionally clear.
+- If the approved still image contains a gesture that must change, explicitly describe a smooth transition from that exact starting pose; do not invent a different starting pose.
+
 ## Geometry and mathematical validation
 - Write physical dimensions explicitly in the prompt; do not describe only relative sizes.
 - Include calculations and derived dimensions, not just the final appearance.
