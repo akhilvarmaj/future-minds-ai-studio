@@ -136,33 +136,37 @@ For the video version, animate the teacher from the approved still's existing op
 **Frame checks:** A quarter of 12 cm is 3 cm; a quarter of 8 cm is 2 cm. Shaded sections must not be equal in physical length. Never crop either strip or distort the scale.
 
 ## Scene 4 — Check the misconception and recap (0:24–0:32)
-**Teaching action:** Distinguish four unequal regions from four equal fractional parts, then recap the method.
+**Teaching action:** Physically erase the incorrect unequal partition, redraw four equal parts with chalk, shade one part, and write the day's takeaway freshly on the chalkboard.
 
-**Composition:** One centred rectangle, straight-on. The opening model must have four obviously unequal regions. It transforms into four equal sections without changing the outer rectangle's dimensions or position.
+**Composition:** One continuous, straight-on classroom shot. Preserve the approved classroom, teacher and two students. Frame enough chalkboard width for the fraction model on the left and the handwritten takeaway on the right. The teacher must not obscure either area.
 
-| Time | Shot / camera | Visual state and action | Text / audio cue |
-|---|---|---|---|
-| 0.0–0.5s | Straight-on close-up, locked | Full rectangle divided into four visibly unequal regions | “Are these quarters?” |
-| 0.5–1.0s | Same | One unequal region is shaded; all four regions remain visible | No dialogue |
-| 1.0–1.5s | Same | Hold long enough to inspect unequal widths | Thinking pause |
-| 1.5–2.0s | Medium close-up | Teacher gives a questioning expression; model remains visible | No dialogue |
-| 2.0–2.5s | Close-up | Unequal boundaries remain unmistakable | “No.” |
-| 2.5–3.0s | Same | Unequal internal boundaries fade to a clean rectangle outline | “The parts…” |
-| 3.0–3.5s | Same | Rectangle is redrawn as four equal-width sections | “…must be equal.” |
-| 3.5–4.0s | Same | Exactly one of the equal sections becomes shaded | Hold |
-| 4.0–4.5s | Same | Outer boundary receives a subtle emphasis | “Find the whole.” |
-| 4.5–5.0s | Same | Four equal sections receive a brief matching emphasis | “Make equal parts.” |
-| 5.0–5.5s | Same | One selected section is highlighted | “Then name the fraction.” |
-| 5.5–6.0s | Same, slightly wider | Three-step recap is placed in clear mobile-safe text | “Find the whole → Make equal parts → Name the fraction” |
-| 6.0–6.5s | Branded end composition | Add the supplied original Future Minds logo as a post-production asset; no AI redraw | Music lifts gently |
-| 6.5–7.0s | Locked | Recap and logo remain crisp and readable | No dialogue |
-| 7.0–7.5s | Locked | Clean branded end frame | Music resolves |
-| 7.5–8.0s | Locked | Hold final frame | End |
+**Opening model (P03):** One rectangle with exactly four visibly unequal regions and one shaded region. The outer rectangle boundary must remain intact throughout the erasing action.
 
-**Post-production text:** “Find the whole → Make equal parts → Name the fraction”. Place original logo from asset A04. Verify exact logo artwork and clear space.
+**Final model (P04):** The same rectangle, same size and position, with exactly three evenly spaced vertical internal lines creating four equal-width sections. No horizontal line and no extra divisions. Shade exactly one of the four equal sections.
 
-**Frame checks:** Opening regions are unequal and are never labelled quarters. Final model has exactly four equal sections and one shaded part. Original logo only.
+**Fresh chalkboard takeaway:** The teacher must physically write these exact three lines in chalk, freshly during this clip:
+1. “Find the whole”
+2. “Make equal parts”
+3. “Name the fraction”
 
+Do not pre-place or digitally animate the takeaway. Keep the final equal-part diagram visible on the left while the teacher writes the takeaway on the right. Reserve that right-side board area from the opening frame.
+
+| Time | Camera / visual action | Unified dialogue, expression and gesture |
+|---|---|---|
+| 0.0–1.2s | Locked straight-on view. Teacher gestures towards the four unequal regions without covering them. | Teacher asks, “Are these quarters?” with a curious expression; lip movement and open-palm gesture align to the question. |
+| 1.2–2.3s | Teacher turns to the board, picks up the duster and physically erases only the three unequal internal dividing lines. Preserve the outer rectangle boundary. | Teacher says, “No. The parts must be equal.” The corrective expression and speech align; the erasing action begins on “No” and continues as she explains. |
+| 2.3–4.0s | Teacher takes chalk and physically draws three evenly spaced vertical lines inside the unchanged outer rectangle. Each line appears progressively from the chalk tip. No horizontal line. Exactly four equal vertical sections result. | The teacher finishes “...must be equal” while drawing. Her gaze follows the chalk tip; natural mouth movement matches speech. |
+| 4.0–4.4s | Teacher shades exactly one of the four equal sections with chalk. Keep the other three unshaded. | No new dialogue; a brief natural pause. |
+| 4.4–7.4s | The final four-equal-part model remains visible on the left. Teacher writes the three takeaway lines freshly, one after another, in the reserved right-side board area. Show chalk contact and progressive handwriting. | Teacher says, in sync with each written line: “Find the whole. Make equal parts. Name the fraction.” Each phrase is spoken as its corresponding line is written. |
+| 7.4–8.0s | Teacher steps slightly aside, leaving both the completed diagram and all three handwritten lines unobstructed. Hold a stable final frame. | No dialogue. Teacher gives a small confirming nod; students remain attentive. |
+
+**Writing legibility:** Use neat, simple, large chalk handwriting. Write one line at a time from left to right. Do not let the teacher's hand or body cover the completed lines. The complete takeaway must be readable in the final frame.
+
+**Audio:** Natural Indian English female teacher voice. Exact dialogue: “Are these quarters? No. The parts must be equal. Find the whole. Make equal parts. Name the fraction.” Do not add or paraphrase words. Natural speaking pace; do not rush the three takeaway phrases.
+
+**Branding:** Use the supplied original Future Minds logo only as a post-production asset in the final edit, if there is a clean reserved area. Never reproduce the generated logo. Do not generate subtitles or digital board text.
+
+**Frame checks:** Opening model has exactly four unequal regions. Teacher physically erases the internal unequal boundaries, preserves the outer rectangle, and physically redraws exactly three evenly spaced vertical lines. Final model has exactly four equal regions and one shaded part. The takeaway is physically handwritten on the board in three lines. No horizontal divider, no digital text animation, no extra regions.
 ## Editing and assembly notes
 1. Generate four separate 8-second clips, not one continuous generation.
 2. Use approved reference assets and consistent prompt descriptions for every clip.
