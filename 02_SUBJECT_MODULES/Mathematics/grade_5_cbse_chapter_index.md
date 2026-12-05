@@ -2,7 +2,7 @@
 
 **Pilot:** CBSE-first, English teaching language  
 **Textbook:** NCERT, *Maths Mela*, Class 5  
-**Status:** Chapters 1–14 inspected from the official English PDFs; Chapter 15 still requires inspection.
+**Status:** All 15 chapters inspected from the official English PDFs; all chapter knowledge records updated.
 
 ## Chapter list
 
@@ -24,12 +24,12 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 | 12 | Racing Seconds | Official English PDF inspected; knowledge record updated |
 | 13 | Animal Jumps | Official English PDF inspected; knowledge record updated |
 | 14 | Maps and Locations | Official English PDF inspected; knowledge record updated |
-| 15 | Data Through Pictures | Title cross-checked; chapter content pending |
+| 15 | Data Through Pictures | Official English PDF inspected; knowledge record updated |
 
 ## How to use this index
 
 - Do not infer a chapter's complete contents from its title.
-- Chapters 1–14 have source-inspected records; continue with Chapter 15 using the official English NCERT PDF.
+- All 15 chapters have source-inspected records. Continue with expert review, curriculum mapping, and original Future Minds learning materials.
 - Keep textbook content distinct from CBSE SAFAL assessment competencies.
 - Record page-level evidence, activities, vocabulary, representations, and exercise types from the chapter itself.
 - Add a topic-to-SAFAL competency mapping only when the link is justified by the source text.
@@ -49,8 +49,8 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 10. Official English Chapter 10 PDF: https://ncert.nic.in/textbook/pdf/eemm110.pdf
 11. Official English Chapter 11 PDF: https://ncert.nic.in/textbook/pdf/eemm111.pdf
 12. Official English Chapter 12 PDF: https://ncert.nic.in/textbook/pdf/eemm112.pdf
-13. Official English Chapter 13 PDF: https://ncert.nic.in/textbook/pdf/eemm113.pdf\n14. Official English Chapter 14 PDF: https://ncert.nic.in/textbook/pdf/eemm114.pdf\n15. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
-16. Cross-check for chapter titles only: https://www.learncbse.net/ncert-books/class-5/maths/
+13. Official English Chapter 13 PDF: https://ncert.nic.in/textbook/pdf/eemm113.pdf\n14. Official English Chapter 14 PDF: https://ncert.nic.in/textbook/pdf/eemm114.pdf\n15. Official English Chapter 15 PDF: https://ncert.nic.in/textbook/pdf/eemm115.pdf\n16. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
+17. Cross-check for chapter titles only: https://www.learncbse.net/ncert-books/class-5/maths/
 
 ## Copyright and use
 
