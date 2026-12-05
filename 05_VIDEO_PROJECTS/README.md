@@ -28,6 +28,7 @@ Keep generated video and high-resolution media in approved external storage when
 - `FM-MATH-G05-FRAC-001/03_lesson_plan.md` — lesson plan aligned to flexible 8-second scene production.
 - `FM-MATH-G05-FRAC-001/04_script.md` — four-scene, 32-second script with 500 ms beat timing; G3 approved by owner on 2026-12-05.
 - `FM-MATH-G05-FRAC-001/05_creative_direction.md` — G4 creative direction approved by owner on 2026-12-05.
-- `FM-MATH-G05-FRAC-001/06_storyboard.md` — G5 storyboard draft; owner approval pending.
+- `FM-MATH-G05-FRAC-001/06_storyboard.md` — G5 storyboard approved by owner on 2026-12-05.
+- `FM-MATH-G05-FRAC-001/07_generation_prompts.md` — G6 generation prompt package draft; owner approval pending.
 
-Status: G1, G2, G3 and G4 complete. G5 storyboard is ready for owner review. Generation prompts and later production gates have not started.
+Status: G1–G5 complete. G6 generation prompts are ready for owner review. Video generation and later production gates have not started.
