@@ -178,7 +178,7 @@ All division examples should have whole-number answers unless the teacher explic
 | M3 | L3 | An item costs ₹58. You pay ₹100. Find the change and check your answer. | ₹42; 58 + 42 = 100 |
 | M4 | L3 | A rate chart lists 3 juice boxes at ₹12 each. Find the line total. | ₹36 |
 | M5 | L3 | Read a three-line bill and identify the item with the highest line total. | Correctly interprets quantity × rate |
-| M6 | L4 | Estimate and calculate the total for items priced ₹178, ₹245 and ₹96. | Estimate about ₹520; exact ₹519 |
+| M6 | L4 | Estimate and calculate the total for items priced ₹178, ₹245 and ₹96. | Estimate about ₹530 (₹180 + ₹250 + ₹100); exact ₹519 |
 | M7 | L4 | Five identical art sheets cost ₹75. Find the unit cost. | ₹15 per sheet |
 | M8 | L4 | Pack A has 4 crayons for ₹52. Pack B has 6 crayons for ₹72. Which has the lower unit cost? | A: ₹13 each; B: ₹12 each; Pack B |
 
