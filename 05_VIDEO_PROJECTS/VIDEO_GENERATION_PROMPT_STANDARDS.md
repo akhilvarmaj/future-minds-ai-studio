@@ -34,6 +34,18 @@ Include every applicable item directly in the written prompt:
 
 Do not omit relevant requirements for brevity. If a critical detail is unknown or ambiguous, ask one focused question instead of assuming.
 
+## Dialogue-to-action synchronization
+
+For every speaking character, synchronize lip movement, facial expression, gaze, head movement and gestures to the exact spoken words—not merely to an independent timestamp track.
+
+- Build one unified time-coded performance timeline. Each row must contain the exact spoken phrase, its mouth/lip action, gaze target, hand/arm action, and the start/end of that action.
+- Anchor each gesture to a spoken keyword or phrase. Example: the hand begins indicating the upper object as the character says “twelve centimetres”, emphasizes its relevant feature on the key noun/number, and settles before the next phrase.
+- Do not start a gesture early, continue it after the related phrase, or move to the next object before the dialogue introduces it.
+- Use natural speech-rate timing and allow brief pauses. Do not force a long sentence into arbitrary 500 ms word slots or let a timestamp override the actual spoken phrase.
+- Keep the voice track and body performance on one continuous timeline. Lip sync must match every spoken word; no silent mouth movement, delayed speech, premature gestures or unrelated hand movement.
+- When exact phoneme-level lip synchronization is unreliable, prioritize accurate complete-phrase synchronization and restrained gestures over excessive choreography.
+- Include a final sync audit: compare every spoken phrase with the corresponding gesture onset, emphasis and release. Reject clips where gesture meaning leads, lags or conflicts with the dialogue.
+
 ## Natural character performance and gesture direction
 
 Every video prompt must describe purposeful, natural character behavior rather than only saying “move naturally” or freezing characters in place.
