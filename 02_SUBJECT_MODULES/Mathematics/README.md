@@ -3,59 +3,52 @@
 **Coverage target:** Grades 1–10  
 **Curriculum tracks:** CBSE, ICSE, Karnataka State Board  
 **Primary teaching language:** English  
-**Build status:** Framework established; grade-wise board mapping and topic evidence are being populated.
-
-## Purpose
-Maintain a reusable, accurate Mathematics knowledge base for Future Minds educational scripts, classroom explanations, worked examples, assessments, storyboards, and video prompts.
+**Current pilot:** Grade 5, CBSE  
+**Build status:** Shared framework established; Grade 5 CBSE source-backed pilot in progress.
 
 ## Architecture
-Use two layers:
-
+Maintain two separate layers:
 1. **Shared mathematical knowledge:** definitions, principles, explanations, worked examples, representations, applications, vocabulary, and misconceptions.
-2. **Board-specific curriculum evidence:** grade placement, learning expectations, prescribed terminology, sequence, depth, textbook references, and academic year for each board.
+2. **Board-specific curriculum evidence:** grade placement, learning expectations, sequence, depth, textbook references, and academic year.
 
 Never infer board or grade applicability from shared knowledge alone.
 
-## Knowledge domains
-The initial taxonomy is an organising framework, not a claim that every item appears in every board or grade.
+## Grade 5 CBSE pilot domains
+The CBSE SAFAL Mathematics Assessment Framework identifies five Grade 5 domains:
+- Algebra
+- Geometry
+- Measurement
+- Number & Operations
+- Statistics & Probability
 
-- Number sense and numeration
-- Whole numbers and integers
-- Fractions, decimals and rational numbers
-- Operations and properties
-- Factors, multiples and divisibility
-- Ratio, proportion and percentage
-- Algebra and patterns
-- Geometry and spatial reasoning
-- Measurement and mensuration
-- Data handling, statistics and probability
-- Coordinate geometry and graphs
-- Commercial / financial arithmetic
+It identifies Grade 5 competencies in whole numbers, fractions, decimals, patterns, estimation, shapes, measurement, time, currency, and data interpretation. SAFAL is an assessment framework; do not mislabel it as the complete prescribed annual syllabus.
 
-The exact topic list, order, and grade placement must be verified separately against each curriculum profile.
+## NCERT Grade 5 textbook reference
+NCERT's 2026 Grade 5 textbook `गणित मेला` (Ganita Mela), ISBN 978-93-5729-872-8, identifies Grade 5 topics including whole numbers and operations, fractions, shapes and spatial relationships, measurement, and data management. The source inspected in this pilot is the Hindi edition. Do not assume English-edition wording or page numbers without checking that edition.
 
 ## File conventions
 - One reusable concept per topic file.
-- Topic IDs should be board-neutral, e.g. `FM-MATH-FRACTIONS`.
-- Use `01_EDUCATION/topic_knowledge_template.md` for each topic record.
-- Record evidence source, edition/year, page or section, URL/path, date checked, and evidence status.
-- Use `Verified`, `Partially verified`, `Unverified`, or `Needs review` for curriculum claims.
+- Topic IDs are board-neutral, e.g. `FM-MATH-FRACTIONS`.
+- Use `01_EDUCATION/topic_knowledge_template.md` for topic records.
+- Record source title, issuer, year/version, page/section, URL/path, date checked, and evidence status.
+- Status labels: Verified, Partially verified, Unverified, Needs review.
 
 ## Teaching and video design
 - Default language: clear, age-appropriate English.
-- Follow the grade-band standards in `01_EDUCATION/teaching_and_assessment_standards.md`.
-- Explain why a method works, not only the steps, where suitable for the grade.
+- Teach for conceptual understanding, reasoning, estimation, representation, and problem-solving.
+- Use concrete materials, diagrams, and contextual problems when mathematically valid.
 - Verify every worked solution and answer key independently.
-- Visual metaphors must preserve mathematical meaning; flag any analogy that could mislead.
-- Include a check for understanding aligned to the learning outcome.
+- Submit educational content for human approval before production.
 
 ## Current build sequence
-1. Establish source registry and curriculum evidence rules.
-2. Build a board-neutral topic taxonomy.
-3. Verify board-wise grade placement from official sources.
-4. Populate topic records, starting with Number Sense and Fractions.
-5. Review with Subject Expert and Pedagogy & Fact Checker.
-6. Obtain human approval before marking any topic production-ready.
+1. Grade 5 CBSE pilot: Number Sense / Whole Numbers.
+2. Fractions.
+3. Decimals.
+4. Geometry and spatial reasoning.
+5. Measurement.
+6. Patterns and algebraic thinking.
+7. Data handling.
+8. Expand to other grades and verify ICSE and Karnataka State Board independently.
 
 ## Important status
-This README does not certify any topic as prescribed for a particular grade or board. See `curriculum_source_register.md` for the sources checked and remaining gaps.
+The Grade 5 CBSE SAFAL competencies are source-backed. This does not certify full syllabus coverage or automatically establish NCERT textbook prescription for every CBSE school. See `curriculum_source_register.md` and `grade_5_cbse_pilot.md`.
