@@ -2,7 +2,7 @@
 
 **Pilot:** CBSE-first, English teaching language  
 **Textbook:** NCERT, *Maths Mela*, Class 5  
-**Status:** Chapters 1–6 inspected from the official English PDFs; chapters 7–15 still require inspection.
+**Status:** Chapters 1–7 inspected from the official English PDFs; chapters 8–15 still require inspection.
 
 ## Chapter list
 
@@ -16,7 +16,7 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 | 4 | We the Travellers — II | Official English PDF inspected; knowledge record updated |
 | 5 | Far and Near | Official English PDF inspected; knowledge record updated |
 | 6 | The Dairy Farm | Official English PDF inspected; knowledge record updated |
-| 7 | Shapes and Patterns | Title cross-checked; chapter content pending |
+| 7 | Shapes and Patterns | Official English PDF inspected; knowledge record updated |
 | 8 | Weight and Capacity | Title cross-checked; chapter content pending |
 | 9 | Coconut Farm | Title cross-checked; chapter content pending |
 | 10 | Symmetrical Designs | Title cross-checked; chapter content pending |
