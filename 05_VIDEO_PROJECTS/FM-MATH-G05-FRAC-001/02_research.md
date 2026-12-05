@@ -4,7 +4,7 @@
 - Project ID: FM-MATH-G05-FRAC-001
 - Topic: Introductory meaning of a fraction; equal parts; identifying the whole
 - Grade / curriculum: Grade 5, CBSE-first pilot
-- Status: Draft research synthesis — Gate G2 approval required
+- Status: G2 approved by owner
 
 ## Source-derived evidence
 Primary source: NCERT, *Maths Mela*, Grade 5, Reprint 2026–27, Chapter 2 — Fractions, official English chapter PDF, printed pp. 17–20.
@@ -56,8 +56,10 @@ Use the textbook only as a source reference. All diagrams, narration, characters
 - SAFAL mapping: not asserted for this specific micro-lesson in this research note.
 - School-specific adoption: not verified; do not state that every CBSE school prescribes this exact book.
 
-## Gate G2 review
-- Subject Expert decision:
-- Pedagogy & Fact Checker decision:
-- Findings / corrections:
-- Approved version / commit:
+## Gate G2 approval
+- Owner decision: APPROVED.
+- Approval date: 2026-12-05.
+- Basis: User confirmation in project conversation.
+- Subject expert / pedagogy validation: The wider Grade 5 CBSE knowledge bank has previously been owner-confirmed as reviewed and approved; this project-specific research approval is recorded separately as owner sign-off.
+- Approved research version commit: c81b31a513e7cb486f6ee5a02931822aa576af37.
+- Findings / corrections: None requested.
