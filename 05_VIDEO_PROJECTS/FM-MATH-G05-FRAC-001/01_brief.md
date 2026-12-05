@@ -8,7 +8,7 @@
 - Curriculum track: CBSE-first pilot
 - Primary language: English
 - Source reference: NCERT *Maths Mela*, Grade 5, Reprint 2026–27, Chapter 2 — Fractions, printed pp. 17–20
-- Status: Revised draft — Gate G1 approval required
+- Status: G1 approved
 
 ## Audience and prior knowledge
 Grade 5 learners. The lesson assumes learners can recognise simple shapes and count objects. Do not assume formal fraction algorithms.
@@ -53,7 +53,7 @@ A fraction only makes sense when we know the whole, and the whole must be divide
 - School-specific textbook adoption is not asserted.
 
 ## Approval
-- Gate G1 — Video brief: Revised; awaiting human approval.
-- Approver:
-- Date:
-- Approved version / commit:
+- Gate G1 — Video brief: APPROVED by user as Future Minds owner.
+- Approval date: 2026-12-05.
+- Approved version commit: 474c0eb7aeb2206e75ae1518473b3c28d0377b1c.
+- G2 — Research approval: Pending.
