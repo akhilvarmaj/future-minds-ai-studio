@@ -12,7 +12,7 @@ This pilot uses:
 1. CBSE's SAFAL Mathematics Assessment Framework Handbook for Grade 5 competencies.
 2. NCERT's Grade 5 textbook `गणित मेला`, first edition January 2026, as a supplementary Grade 5 textbook reference. The inspected PDF is the Hindi edition.
 
-The SAFAL handbook is an assessment framework, not a complete annual syllabus. The NCERT source inspected is the Hindi edition; do not copy its wording, page numbers, or assume exact parity with an English edition without inspecting the English source.
+The SAFAL handbook is an assessment framework, not a complete annual syllabus. The NCERT source inspected for the chapter library is the official English *Maths Mela*, Grade 5, reprint 2026–27, through the 15 chapter PDFs listed in the chapter index. The Hindi edition is not the source for the English chapter records. The textbook is a reference source, not proof that every CBSE school prescribes this exact book.
 
 **Evidence status:** Grade 5 competencies are verified against the CBSE SAFAL framework. Complete 2026–27 school-wise prescribed textbook and syllabus coverage remains to be confirmed.
 
@@ -112,7 +112,8 @@ This approach is consistent with the NCERT Grade 5 textbook preface, which empha
 - Human approval is required before marking a topic production-ready.
 
 ## 7. Remaining verification work
-- Inspect the NCERT Grade 5 English edition and record its exact title, edition, contents, and page references.
-- Confirm the CBSE academic-year documents or school-adopted textbook references applicable to the intended learner cohort.
+- Confirm the academic-year documents and school-adopted textbook applicable to each intended learner cohort.
 - Do not assume that all CBSE-affiliated schools use identical Grade 5 textbooks.
-- Verify individual topic coverage and sequencing against the selected school/textbook before claiming exact syllabus alignment.
+- Review the chapter records with a qualified Mathematics subject expert and an experienced primary educator.
+- Complete topic-level SAFAL mapping and build diagnostic questions across proficiency levels.
+- Treat the current NCERT English chapter records as source-inspected working notes, not school-specific syllabus certification.
