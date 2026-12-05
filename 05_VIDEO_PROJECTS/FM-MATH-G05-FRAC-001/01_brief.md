@@ -8,7 +8,7 @@
 - Curriculum track: CBSE-first pilot
 - Primary language: English
 - Source reference: NCERT *Maths Mela*, Grade 5, Reprint 2026–27, Chapter 2 — Fractions, printed pp. 17–20
-- Status: Draft — Gate G1 approval required
+- Status: Revised draft — Gate G1 approval required
 
 ## Audience and prior knowledge
 Grade 5 learners. The lesson assumes learners can recognise simple shapes and count objects. Do not assume formal fraction algorithms.
@@ -24,10 +24,13 @@ These are original lesson objectives derived from the chapter's opening concepts
 ## Central message
 A fraction only makes sense when we know the whole, and the whole must be divided into equal parts.
 
-## Proposed format
+## Production format and duration
+- Each generated scene is one separate 8-second video clip.
+- Use a maximum of 4–5 scenes per video.
+- Total runtime is determined by scene count: 4 scenes = 32 seconds; 5 scenes = 40 seconds. Fewer scenes may be used when the topic needs less explanation.
+- Scene count is topic-dependent. Select only the scenes needed to teach the objective clearly; do not add scenes to fill a target duration.
+- The 8-second clip limit is a generation constraint, not a requirement that every scene contain a complete teaching idea. Keep each scene focused on one visual action or explanation.
 - Format: Short animated teaching video with a teacher-led explanation and simple visual demonstration.
-- Proposed duration: 60–90 seconds.
-- Structure: Hook → identify the whole → divide into equal parts → compare same fraction label across different-sized wholes → recap/check.
 - Visual approach: Clean classroom-style 2D/3D hybrid visuals; large, uncluttered fraction shapes; clear labels.
 - On-screen text: Minimal; use fraction notation only after the visual meaning is clear.
 
@@ -45,12 +48,12 @@ A fraction only makes sense when we know the whole, and the whole must be divide
 - This video covers only the introductory meaning of a fraction and the importance of the whole; it does not cover the full chapter.
 
 ## Assumptions and open items
-- Duration is a proposed production target and can be adjusted at script approval.
+- Final scene count will be selected during storyboarding, within the 4–5 scene maximum.
 - Confirm whether recurring characters or a teacher-only visual are preferred before storyboard production.
 - School-specific textbook adoption is not asserted.
 
 ## Approval
-- Gate G1 — Video brief: Pending human approval.
+- Gate G1 — Video brief: Revised; awaiting human approval.
 - Approver:
 - Date:
 - Approved version / commit:
