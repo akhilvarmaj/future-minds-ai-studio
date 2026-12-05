@@ -26,6 +26,13 @@ It identifies Grade 5 competencies in whole numbers, fractions, decimals, patter
 ## NCERT Grade 5 textbook reference
 NCERT's 2026 Grade 5 textbook `गणित मेला` (Ganita Mela), ISBN 978-93-5729-872-8, identifies Grade 5 topics including whole numbers and operations, fractions, shapes and spatial relationships, measurement, and data management. The source inspected in this pilot is the Hindi edition. Do not assume English-edition wording or page numbers without checking that edition.
 
+## Grade 5 chapter library
+
+- `grade_5_cbse_chapter_index.md` lists the 15 *Maths Mela* chapters and their evidence status.
+- `Grade_5_CBSE_Chapters/` contains one research record per chapter.
+- Chapter titles are provisionally cross-checked; chapter content, page references, and exact learning outcomes remain pending direct inspection of the official English chapter PDFs.
+- `Topics/fractions_grade_5_cbse.md` remains a draft topic record and must be reconciled against the actual Chapter 2 text before approval.
+
 ## File conventions
 - One reusable concept per topic file.
 - Topic IDs are board-neutral, e.g. `FM-MATH-FRACTIONS`.
