@@ -2,7 +2,7 @@
 
 **Pilot:** CBSE-first, English teaching language  
 **Textbook:** NCERT, *Maths Mela*, Class 5  
-**Status:** Chapters 1–11 inspected from the official English PDFs; chapters 12–15 still require inspection.
+**Status:** Chapters 1–12 inspected from the official English PDFs; chapters 13–15 still require inspection.
 
 ## Chapter list
 
@@ -21,7 +21,7 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 | 9 | Coconut Farm | Official English PDF inspected; knowledge record updated |
 | 10 | Symmetrical Designs | Official English PDF inspected; knowledge record updated |
 | 11 | Grandmother's Quilt | Official English PDF inspected; knowledge record updated |
-| 12 | Racing Seconds | Title cross-checked; chapter content pending |
+| 12 | Racing Seconds | Official English PDF inspected; knowledge record updated |
 | 13 | Animal Jumps | Title cross-checked; chapter content pending |
 | 14 | Maps and Locations | Title cross-checked; chapter content pending |
 | 15 | Data Through Pictures | Title cross-checked; chapter content pending |
@@ -29,7 +29,7 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 ## How to use this index
 
 - Do not infer a chapter's complete contents from its title.
-- Chapters 1–3 have source-inspected records; continue with Chapter 4 onward using the official English NCERT PDFs.
+- Chapters 1–12 have source-inspected records; continue with Chapters 13–15 using the official English NCERT PDFs.
 - Keep textbook content distinct from CBSE SAFAL assessment competencies.
 - Record page-level evidence, activities, vocabulary, representations, and exercise types from the chapter itself.
 - Add a topic-to-SAFAL competency mapping only when the link is justified by the source text.
@@ -48,7 +48,8 @@ The 15 chapter titles below are cross-checked against publicly indexed chapter l
 9. Official English Chapter 9 PDF: https://ncert.nic.in/textbook/pdf/eemm109.pdf
 10. Official English Chapter 10 PDF: https://ncert.nic.in/textbook/pdf/eemm110.pdf
 11. Official English Chapter 11 PDF: https://ncert.nic.in/textbook/pdf/eemm111.pdf
-12. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
+12. Official English Chapter 12 PDF: https://ncert.nic.in/textbook/pdf/eemm112.pdf
+13. CBSE SAFAL Mathematics Assessment Framework Handbook: https://cbseacademic.nic.in/web_material/Manuals/safal_mathshandbook.pdf
 13. Cross-check for chapter titles only: https://www.learncbse.net/ncert-books/class-5/maths/
 
 ## Copyright and use
